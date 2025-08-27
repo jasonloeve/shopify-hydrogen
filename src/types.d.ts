@@ -1,4 +1,4 @@
-declare module "@remix-run/react" {
+declare module "react-router" {
   export function useMatches(): any[]
   export function Await(props: { resolve: any; children: React.ReactNode }): JSX.Element
   export function useAsyncValue(): any

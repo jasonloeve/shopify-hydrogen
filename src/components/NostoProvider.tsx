@@ -1,10 +1,11 @@
 import { NostoProvider as NostoComponent } from "@nosto/nosto-react"
 import { NostoSession } from "@nosto/shopify-hydrogen"
-import { useMatches } from "@remix-run/react"
+import { useMatches } from "react-router"
 import { parseGid } from "@shopify/hydrogen"
 import createScriptLoader from "../createScriptLoader";
 
 type BaseNostoProviderProps = React.ComponentProps<typeof NostoComponent>
+
 
 interface NostoProviderProps extends BaseNostoProviderProps {
     nonce: string

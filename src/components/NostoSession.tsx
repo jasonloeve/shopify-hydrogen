@@ -1,6 +1,6 @@
 import { NostoSession as NostoComponent } from "@nosto/nosto-react"
 import crypto from "crypto-es"
-import { Await, useAsyncValue, useMatches } from "@remix-run/react"
+import { Await, useAsyncValue, useMatches } from "react-router"
 
 //Polyfill the Array.prototype.at() method for all browsers
 if (!Array.prototype.at) {
